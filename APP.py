@@ -18,7 +18,7 @@ st.divider()
 
 @st.cache_data
 def load_data():
-    url = "https://raw.githubusercontent.com/madihaaarif/Home-Loan-prediction/cd10d4db40531445c69b403cd453c37000d4a472/Loan_Home_pred.csv"
+    url = "https://raw.githubusercontent.com/madihaaarif/Home-Loan-prediction-System/main/Loan_Home_pred.csv"
     df = pd.read_csv(url)
     df["Dependents"] = df["Dependents"].replace("3+", "4")
     df["Dependents"] = pd.to_numeric(df["Dependents"].astype(str).str.strip(), errors="coerce")
